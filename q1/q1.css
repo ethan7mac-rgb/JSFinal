@@ -1,0 +1,35 @@
+/* Do not change this CSS. */
+
+html {
+    font-size: 16px;
+}
+
+#grid {
+    border: 3px dashed red;
+    padding: 1rem;
+    margin-top: 1rem;
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.item {
+    border: solid 3px black;
+    padding: 40px;
+}
+
+.item:hover {
+    cursor: pointer;
+    box-shadow: inset 0 0 0 40px lightblue;
+}
+
+ul {
+    margin: 0;
+}
+
+ul:hover {
+    cursor: default;
+}
+
+/* Do not change this CSS. */

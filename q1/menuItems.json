@@ -1,0 +1,76 @@
+{
+    "menuItems": [
+        {
+            "category": "DES",
+            "name": "baked alaska",
+            "price": 16,
+            "rank": 4
+        },
+        {
+            "category": "DES",
+            "name": "creme brulee",
+            "price": 13,
+            "rank": 12
+        },
+        {
+            "category": "APP",
+            "name": "porchini and asparagus risotto",
+            "price": 15,
+            "rank": 7
+        },
+        {
+            "category": "APP",
+            "name": "beef carpaccio",
+            "price": 18,
+            "rank": 6
+        },
+        {
+            "category": "ENT",
+            "name": "duck two ways",
+            "price": 28,
+            "rank": 3
+        },
+        {
+            "category": "DES",
+            "name": "house made gelato",
+            "price": 10,
+            "rank": 11
+        },
+        {
+            "category": "APP",
+            "name": "beet and orange salad",
+            "price": 17,
+            "rank": 10
+        },
+        {
+            "category": "ENT",
+            "name": "chicken valdostana",
+            "price": 25,
+            "rank": 5
+        },
+        {
+            "category": "ENT",
+            "name": "lamb shank nehari",
+            "price": 27,
+            "rank": 1
+        },
+        {
+            "category": "ENT",
+            "name": "herb crusted rack of lamb",
+            "price": 32,
+            "rank": 8
+        },
+        {
+            "category": "DES",
+            "name": "lemon tart",
+            "price": 11,
+            "rank": 9
+        },
+        {
+            "category": "APP",
+            "name": "oysters rockefeller",
+            "price": 20,
+            "rank": 2
+        }
+    ]
+}
